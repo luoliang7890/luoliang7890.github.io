@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SnapTable-sheet</title>
+<style>
+:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+p{color:var(--muted)} a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin:0}
+.app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
+.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+.app-desc{margin:28px 0 0;font-size:16px;color:var(--muted);white-space:pre-wrap}
+.app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.app-footer h2{font-size:16px;margin:0 0 8px}
+.app-footer .links{margin-top:16px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.muted{color:var(--muted)}
+select{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+</style>
+</head><body><main>
+<div class="app-hero">
+<a class="app-icon" href="https://apps.apple.com/cn/app/snaptable-sheet/id6845347970?uo=4" target="_blank" rel="noopener"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/5d/f2/685df230-a32b-334c-dafa-214ca8a2dc20/AppIcon-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg" alt=""/></a>
+<div>
+<h1><a id="appName" href="https://apps.apple.com/cn/app/snaptable-sheet/id6845347970?uo=4" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">SnapTable-sheet</a></h1>
+<p class="meta" id="tagline">Photo tables to Excel &amp; CSV</p>
+<p class="meta">版本 1.0 · 更新于 2026-12-09</p>
+</div></div>
+<div class="shot-grid">
+<img src="https://is1-ssl.mzstatic.com/image/thumb/HXXWXQQ6u7SSMJT3qKluRA/1179x2556bb.png" alt="screenshot"/>
+<img src="https://is1-ssl.mzstatic.com/image/thumb/9gs2JW-uXIPTyiz4F4ZOVw/1179x2556bb.png" alt="screenshot"/>
+<img src="https://is1-ssl.mzstatic.com/image/thumb/IhipFt1jqyLWRe5UecjMPw/1179x2556bb.png" alt="screenshot"/>
+</div>
+<pre class="app-desc" id="appDesc">SnapTable turns a photo of a printed table into an editable spreadsheet — on your iPhone or iPad.
+
+Take a picture of a paper table, or choose an existing image or screenshot from Photos. SnapTable detects the grid with on-device Vision OCR, shows the lines so you can align corners and rows, then reads each cell into a spreadsheet you can edit.
+
+Fix a misspelled word, add or remove rows and columns while adjusting the grid, then export Excel (.xlsx) or CSV. Share from the system share sheet or save to Files. Recognition and export run on this device; this version does not upload your photo to a SnapTable server to process a table.
+
+v1 asks only for Camera and Photos permissions for this workflow. There is no account to create, no cloud sync, and no in-app purchase in this version.</pre>
+<section class="app-footer">
+<h2 id="footTitle">联系我们</h2>
+<p id="footNote">有问题或建议，欢迎发邮件联系我们。</p>
+<p><a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+<div class="links"><a id="linkPrivacy" href="https://longlinjsy-snaptable.surge.sh/privacy.html" target="_blank" rel="noopener">隐私</a><a id="linkSupport" href="https://longlinjsy-snaptable.surge.sh/support.html" target="_blank" rel="noopener">支持</a></div>
+</section></main>
+
+<script>
+const LANGS = {"en": {"name": "SnapTable-sheet", "tagline": "Photo tables to Excel & CSV", "description": "SnapTable turns a photo of a printed table into an editable spreadsheet — on your iPhone or iPad.\n\nTake a picture of a paper table, or choose an existing image or screenshot from Photos. SnapTable detects the grid with on-device Vision OCR, shows the lines so you can align corners and rows, then reads each cell into a spreadsheet you can edit.\n\nFix a misspelled word, add or remove rows and columns while adjusting the grid, then export Excel (.xlsx) or CSV. Share from the system share sheet or save to Files. Recognition and export run on this device; this version does not upload your photo to a SnapTable server to process a table.\n\nv1 asks only for Camera and Photos permissions for this workflow. There is no account to create, no cloud sync, and no in-app purchase in this version."}, "zh-Hans": {"name": "SnapTable-sheet", "tagline": "Photo tables to Excel & CSV", "description": "SnapTable turns a photo of a printed table into an editable spreadsheet — on your iPhone or iPad.\n\nTake a picture of a paper table, or choose an existing image or screenshot from Photos. SnapTable detects the grid with on-device Vision OCR, shows the lines so you can align corners and rows, then reads each cell into a spreadsheet you can edit.\n\nFix a misspelled word, add or remove rows and columns while adjusting the grid, then export Excel (.xlsx) or CSV. Share from the system share sheet or save to Files. Recognition and export run on this device; this version does not upload your photo to a SnapTable server to process a table.\n\nv1 asks only for Camera and Photos permissions for this workflow. There is no account to create, no cloud sync, and no in-app purchase in this version."}};
+const sel = document.getElementById('langSel');
+function apply(loc) {
+  const L = LANGS[loc] || {};
+  const n = document.getElementById('appName'); if (n) n.textContent = L.name || '';
+  document.title = L.name || '';
+  const tag = document.getElementById('tagline'); if (tag) tag.textContent = L.tagline || '';
+  const desc = document.getElementById('appDesc'); if (desc) desc.textContent = L.description || '';
+  const footH = document.getElementById('footTitle');
+  const footN = document.getElementById('footNote');
+  const p = document.getElementById('linkPrivacy');
+  const s = document.getElementById('linkSupport');
+  if (String(loc).indexOf('en') === 0) {
+    if (footH) footH.textContent = 'Contact Us';
+    if (footN) footN.textContent = 'Questions or feedback? Email us.';
+    if (p && p.tagName === 'A') p.textContent = 'Privacy';
+    if (s && s.tagName === 'A') s.textContent = 'Support';
+    document.documentElement.lang = 'en';
+  } else {
+    if (footH) footH.textContent = '联系我们';
+    if (footN) footN.textContent = '有问题或建议，欢迎发邮件联系我们。';
+    if (p && p.tagName === 'A') p.textContent = '隐私';
+    if (s && s.tagName === 'A') s.textContent = '支持';
+    document.documentElement.lang = 'zh-Hans';
+  }
+}
+if (sel) sel.addEventListener('change', function(e){ apply(e.target.value); });
+</script>
+
+</body></html>
