@@ -8,38 +8,97 @@
 :root { --bg:#0e1413; --ink:#f4f0e8; --muted:#b4c2bd; --line:rgba(244,240,232,.12); --teal-2:#9ad4cc; --max:44rem; }
 * { box-sizing: border-box; }
 html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); }
-body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif; line-height:1.6; font-size:17px; }
+body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","PingFang TC","Hiragino Sans","Hiragino Sans GB","Microsoft YaHei","Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif; line-height:1.6; font-size:17px; }
 a { color:var(--teal-2); }
 a:hover { color:#c8efe9; }
 header { border-bottom:1px solid var(--line); padding:1.25rem 1.5rem; }
 header .wrap, main, footer .wrap { max-width:var(--max); margin:0 auto; }
+header .wrap { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; }
 header .brand { font-weight:650; letter-spacing:-0.02em; color:var(--ink); text-decoration:none; font-size:1.05rem; }
 nav { display:flex; gap:1.25rem; margin-top:.65rem; }
 nav a { color:var(--muted); text-decoration:none; font-size:.95rem; }
 nav a[aria-current=page] { color:var(--ink); }
+.lang-switch { flex:0 0 auto; }
+.lang-switch select { background:#16201e; color:var(--ink); border:1px solid var(--line); border-radius:.5rem; padding:.35rem .6rem; font:inherit; font-size:.9rem; max-width:9.5rem; }
+.lang-switch select:focus { outline:2px solid var(--teal-2); outline-offset:1px; }
+.visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 main { padding:2.5rem 1.5rem 4rem; }
 h1 { font-size:2rem; letter-spacing:-0.03em; line-height:1.2; margin:0 0 .75rem; }
 h2 { font-size:1.25rem; letter-spacing:-0.02em; margin:2rem 0 .6rem; }
-.lead, footer, .zh { color:var(--muted); }
+.lead, footer { color:var(--muted); }
 ul { padding-left:1.2rem; }
 footer { border-top:1px solid var(--line); padding:1.25rem 1.5rem 2rem; font-size:.9rem; }
 code { font-size:.92em; }
+[data-lang][hidden] { display:none !important; }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap">
-      <a class="brand" href="index.html">SnapTable</a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="support.html" aria-current="page">Support</a>
-      </nav>
+      <div data-lang="en">
+        <a class="brand" href="index.html">SnapTable</a>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="support.html" aria-current="page">Support</a>
+        </nav>
+      </div>
+      <div data-lang="zh-Hant" hidden>
+        <a class="brand" href="index.html">SnapTable</a>
+        <nav>
+          <a href="index.html">首頁</a>
+          <a href="privacy.html">隱私權</a>
+          <a href="support.html" aria-current="page">支援</a>
+        </nav>
+      </div>
+      <div data-lang="ja" hidden>
+        <a class="brand" href="index.html">SnapTable</a>
+        <nav>
+          <a href="index.html">ホーム</a>
+          <a href="privacy.html">プライバシー</a>
+          <a href="support.html" aria-current="page">サポート</a>
+        </nav>
+      </div>
+      <div data-lang="de" hidden>
+        <a class="brand" href="index.html">SnapTable</a>
+        <nav>
+          <a href="index.html">Start</a>
+          <a href="privacy.html">Datenschutz</a>
+          <a href="support.html" aria-current="page">Support</a>
+        </nav>
+      </div>
+      <div data-lang="fr" hidden>
+        <a class="brand" href="index.html">SnapTable</a>
+        <nav>
+          <a href="index.html">Accueil</a>
+          <a href="privacy.html">Confidentialité</a>
+          <a href="support.html" aria-current="page">Assistance</a>
+        </nav>
+      </div>
+      <div data-lang="es" hidden>
+        <a class="brand" href="index.html">SnapTable</a>
+        <nav>
+          <a href="index.html">Inicio</a>
+          <a href="privacy.html">Privacidad</a>
+          <a href="support.html" aria-current="page">Soporte</a>
+        </nav>
+      </div>
+      <div class="lang-switch">
+        <label class="visually-hidden" for="lang-select">Language / 語言 / 言語 / Sprache / Langue / Idioma</label>
+        <select id="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="de">Deutsch</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        </select>
+      </div>
     </div>
   </header>
-  <main>
+  <main data-lang="en" data-title="Support · SnapTable">
     <h1>Support</h1>
-    <p class="lead">Help for SnapTable 1.2.</p>
+    <p class="lead">Help for SnapTable 1.3.</p>
 
     <h2>Contact</h2>
     <p>Email <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a> for product questions, privacy requests, or to report a problem. Please include your device model and iOS version when you can.</p>
@@ -57,16 +116,201 @@ code { font-size:.92em; }
 
     <h2>Privacy</h2>
     <p>Recognition runs on your device. There is no account, no cloud sync, and no in-app purchase. See the <a href="privacy.html">Privacy Policy</a> for permissions and data practices.</p>
-
-    <h2>中文摘要</h2>
-    <p class="zh">如需支持，请发送邮件至 <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a>。使用流程：拍照、从相册选择、合并多张照片或导入 PDF → 拖动四个角并调整网格 → 编辑单元格 → 导出 Excel 或 CSV。识别成功的表格会保存在首页的历史记录中，可重新打开或删除。隐私说明见 <a href="privacy.html">隐私政策</a>。</p>
   </main>
-  <footer>
+  <main data-lang="zh-Hant" data-title="支援 · SnapTable" hidden>
+    <h1>支援</h1>
+    <p class="lead">SnapTable 1.3 使用說明。</p>
+
+    <h2>聯絡我們</h2>
+    <p>如有產品問題、隱私權相關請求或要回報問題，請來信 <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a>。方便的話，請附上你的裝置型號與 iOS 版本。</p>
+
+    <h2>如何轉換表格</h2>
+    <ul>
+      <li>在主畫面點一下 <strong>拍照</strong> 或 <strong>從照片選擇</strong>。要合併多張圖片，請點一下 <strong>合併照片</strong>。要使用 PDF，請點一下 <strong>匯入 PDF</strong>，並選擇含有表格的頁面；只選一頁時會開啟調整畫面，選多頁時會一起辨識並合併。</li>
+      <li>在調整畫面拖曳四個角，把傾斜或有透視變形的表格拉正，並調整列與欄，讓格線對齊紙本表格，然後繼續。</li>
+      <li>在編輯畫面點一下儲存格即可修正文字，也可以重新命名表格，或新增與刪除列和欄。在以數字為主的欄中，看起來異常的儲存格會被標示，方便你檢查。</li>
+      <li>在匯出畫面選擇 Excel 或 CSV，然後分享檔案或儲存到「檔案」。</li>
+    </ul>
+
+    <h2>歷史紀錄</h2>
+    <p>辨識成功的結果會儲存在主畫面的「歷史紀錄」中。點一下紀錄即可重新開啟，也可以刪除不再需要的紀錄。歷史紀錄只保存在你的裝置上。</p>
+
+    <h2>隱私權</h2>
+    <p>辨識在你的裝置上完成。沒有帳號、沒有雲端同步，也沒有 App 內購買。權限與資料處理方式請參閱<a href="privacy.html">隱私權政策</a>。</p>
+  </main>
+  <main data-lang="ja" data-title="サポート · SnapTable" hidden>
+    <h1>サポート</h1>
+    <p class="lead">SnapTable 1.3 のヘルプです。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>製品に関するご質問、プライバシーに関するご請求、問題のご報告は <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a> までメールでお送りください。可能であれば、デバイスのモデルと iOS のバージョンもお知らせください。</p>
+
+    <h2>表を変換する方法</h2>
+    <ul>
+      <li>ホーム画面で <strong>写真を撮る</strong> または <strong>写真から選択</strong> をタップします。複数の画像をまとめるには <strong>写真を結合</strong> をタップします。PDF を使うには <strong>PDF を読み込む</strong> をタップし、表があるページを選びます。1 ページの場合は調整画面が開き、複数ページの場合はまとめて認識して結合します。</li>
+      <li>調整画面で四隅をドラッグして、傾いた表や遠近のゆがみがある表を平らにし、罫線が紙の表に合うように行と列を調整してから、次へ進みます。</li>
+      <li>編集画面では、セルをタップして文字を修正したり、表の名前を変更したり、行や列を追加・削除したりできます。数値が多い列で不自然に見えるセルは強調表示されるので、確認しやすくなります。</li>
+      <li>書き出し画面で Excel または CSV を選び、ファイルを共有するか「ファイル」に保存します。</li>
+    </ul>
+
+    <h2>履歴</h2>
+    <p>認識に成功した結果は、ホーム画面の「履歴」に保存されます。記録をタップすると開き直せます。不要になった記録は削除できます。履歴はデバイス内に保存されます。</p>
+
+    <h2>プライバシー</h2>
+    <p>認識はデバイス上で行われます。アカウント、クラウド同期、アプリ内課金はありません。アクセス許可とデータの取り扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+  </main>
+  <main data-lang="de" data-title="Support · SnapTable" hidden>
+    <h1>Support</h1>
+    <p class="lead">Hilfe zu SnapTable 1.3.</p>
+
+    <h2>Kontakt</h2>
+    <p>Schreibe an <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a>, wenn du Fragen zum Produkt hast, eine Datenschutzanfrage stellen oder ein Problem melden möchtest. Gib nach Möglichkeit dein Gerätemodell und deine iOS-Version an.</p>
+
+    <h2>So wandelst du eine Tabelle um</h2>
+    <ul>
+      <li>Tippe auf dem Startbildschirm auf <strong>Foto aufnehmen</strong> oder <strong>Aus Fotos wählen</strong>. Um mehrere Bilder zu kombinieren, tippe auf <strong>Fotos verbinden</strong>. Um ein PDF zu verwenden, tippe auf <strong>PDF importieren</strong> und wähle die Seiten mit Tabellen aus; bei einer Seite öffnet sich der Anpassungsbildschirm, mehrere Seiten werden erkannt und zusammengeführt.</li>
+      <li>Ziehe auf dem Anpassungsbildschirm die vier Ecken, um eine schiefe Tabelle oder eine Tabelle mit Perspektive zu begradigen, und passe die Zeilen und Spalten an, bis das Raster zur gedruckten Tabelle passt. Fahre dann fort.</li>
+      <li>Tippe auf dem Bearbeitungsbildschirm auf eine Zelle, um Text zu korrigieren, benenne die Tabelle um oder füge Zeilen und Spalten hinzu bzw. lösche sie. Zellen, die in einer überwiegend numerischen Spalte ungewöhnlich wirken, werden hervorgehoben, damit du sie prüfen kannst.</li>
+      <li>Wähle beim Exportieren Excel oder CSV und teile die Datei oder sichere sie in „Dateien“.</li>
+    </ul>
+
+    <h2>Verlauf</h2>
+    <p>Erfolgreiche Erkennungen werden im Verlauf auf dem Startbildschirm gespeichert. Tippe auf einen Eintrag, um ihn wieder zu öffnen, oder lösche Einträge, die du nicht mehr brauchst. Der Verlauf bleibt auf deinem Gerät.</p>
+
+    <h2>Datenschutz</h2>
+    <p>Die Erkennung läuft auf deinem Gerät. Es gibt kein Konto, keine Cloud-Synchronisierung und keine In-App-Käufe. Informationen zu Berechtigungen und zum Umgang mit Daten findest du in der <a href="privacy.html">Datenschutzerklärung</a>.</p>
+  </main>
+  <main data-lang="fr" data-title="Assistance · SnapTable" hidden>
+    <h1>Assistance</h1>
+    <p class="lead">Aide pour SnapTable 1.3.</p>
+
+    <h2>Contact</h2>
+    <p>Écrivez à <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a> pour toute question sur le produit, toute demande relative à la confidentialité ou pour signaler un problème. Si possible, indiquez le modèle de votre appareil et votre version d’iOS.</p>
+
+    <h2>Comment convertir un tableau</h2>
+    <ul>
+      <li>Sur l’écran d’accueil, touchez <strong>Prendre une photo</strong> ou <strong>Choisir dans Photos</strong>. Pour combiner plusieurs images, touchez <strong>Fusionner des photos</strong>. Pour utiliser un PDF, touchez <strong>Importer un PDF</strong> et sélectionnez les pages qui contiennent des tableaux ; une seule page ouvre l’écran d’ajustement, plusieurs pages sont reconnues et fusionnées.</li>
+      <li>Sur l’écran d’ajustement, faites glisser les quatre coins pour redresser un tableau incliné ou déformé par la perspective, puis ajustez les lignes et les colonnes pour que la grille corresponde au tableau imprimé, et continuez.</li>
+      <li>Dans l’écran de modification, touchez une cellule pour corriger le texte, renommez le tableau, ou ajoutez et supprimez des lignes et des colonnes. Les cellules qui semblent inhabituelles dans une colonne surtout numérique sont mises en évidence pour que vous puissiez les vérifier.</li>
+      <li>Dans l’écran d’export, choisissez Excel ou CSV, puis partagez le fichier ou enregistrez-le dans Fichiers.</li>
+    </ul>
+
+    <h2>Historique</h2>
+    <p>Les reconnaissances réussies sont enregistrées dans l’Historique sur l’écran d’accueil. Touchez un élément pour le rouvrir, ou supprimez ceux dont vous n’avez plus besoin. L’historique reste sur votre appareil.</p>
+
+    <h2>Confidentialité</h2>
+    <p>La reconnaissance s’effectue sur votre appareil. Il n’y a ni compte, ni synchronisation dans le cloud, ni achat intégré. Consultez la <a href="privacy.html">politique de confidentialité</a> pour en savoir plus sur les autorisations et le traitement des données.</p>
+  </main>
+  <main data-lang="es" data-title="Soporte · SnapTable" hidden>
+    <h1>Soporte</h1>
+    <p class="lead">Ayuda para SnapTable 1.3.</p>
+
+    <h2>Contacto</h2>
+    <p>Escribe a <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a> si tienes preguntas sobre el producto, solicitudes de privacidad o quieres informar de un problema. Si puedes, incluye el modelo de tu dispositivo y la versión de iOS.</p>
+
+    <h2>Cómo convertir una tabla</h2>
+    <ul>
+      <li>En la pantalla de inicio, toca <strong>Hacer foto</strong> o <strong>Elegir de Fotos</strong>. Para combinar varias imágenes, toca <strong>Combinar fotos</strong>. Para usar un PDF, toca <strong>Importar PDF</strong> y selecciona las páginas que contienen tablas; si eliges una página se abre la pantalla de ajuste, y si eliges varias, se reconocen y se combinan.</li>
+      <li>En la pantalla de ajuste, arrastra las cuatro esquinas para enderezar una tabla inclinada o con perspectiva, y ajusta las filas y columnas para que la cuadrícula coincida con la tabla impresa; después, continúa.</li>
+      <li>En la pantalla de edición, toca una celda para corregir el texto, cambia el nombre de la tabla o añade y elimina filas y columnas. Las celdas que parecen inusuales en una columna mayormente numérica se resaltan para que puedas revisarlas.</li>
+      <li>En la pantalla de exportación, elige Excel o CSV y comparte el archivo o guárdalo en Archivos.</li>
+    </ul>
+
+    <h2>Historial</h2>
+    <p>Los reconocimientos correctos se guardan en el Historial de la pantalla de inicio. Toca un registro para volver a abrirlo o elimina los que ya no necesites. El historial permanece en tu dispositivo.</p>
+
+    <h2>Privacidad</h2>
+    <p>El reconocimiento se realiza en tu dispositivo. No hay cuenta, ni sincronización en la nube, ni compras dentro de la app. Consulta la <a href="privacy.html">política de privacidad</a> para conocer los permisos y el tratamiento de datos.</p>
+  </main>
+  <footer data-lang="en">
     <div class="wrap">
-      <p>SnapTable · version 1.2 · <a href="https://luoliang7890.github.io/table/">luoliang7890.github.io/table/</a></p>
+      <p>SnapTable · version 1.3 · <a href="https://luoliang7890.github.io/table/">luoliang7890.github.io/table/</a></p>
       <p>Contact: <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
       <p><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
     </div>
   </footer>
+  <footer data-lang="zh-Hant" hidden>
+    <div class="wrap">
+      <p>SnapTable · 版本 1.3 · <a href="https://luoliang7890.github.io/table/">luoliang7890.github.io/table/</a></p>
+      <p>聯絡信箱：<a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+      <p><a href="privacy.html">隱私權政策</a> · <a href="support.html">支援</a></p>
+    </div>
+  </footer>
+  <footer data-lang="ja" hidden>
+    <div class="wrap">
+      <p>SnapTable · バージョン 1.3 · <a href="https://luoliang7890.github.io/table/">luoliang7890.github.io/table/</a></p>
+      <p>お問い合わせ：<a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+      <p><a href="privacy.html">プライバシーポリシー</a> · <a href="support.html">サポート</a></p>
+    </div>
+  </footer>
+  <footer data-lang="de" hidden>
+    <div class="wrap">
+      <p>SnapTable · Version 1.3 · <a href="https://luoliang7890.github.io/table/">luoliang7890.github.io/table/</a></p>
+      <p>Kontakt: <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+      <p><a href="privacy.html">Datenschutzerklärung</a> · <a href="support.html">Support</a></p>
+    </div>
+  </footer>
+  <footer data-lang="fr" hidden>
+    <div class="wrap">
+      <p>SnapTable · version 1.3 · <a href="https://luoliang7890.github.io/table/">luoliang7890.github.io/table/</a></p>
+      <p>Contact : <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+      <p><a href="privacy.html">Politique de confidentialité</a> · <a href="support.html">Assistance</a></p>
+    </div>
+  </footer>
+  <footer data-lang="es" hidden>
+    <div class="wrap">
+      <p>SnapTable · versión 1.3 · <a href="https://luoliang7890.github.io/table/">luoliang7890.github.io/table/</a></p>
+      <p>Contacto: <a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+      <p><a href="privacy.html">Política de privacidad</a> · <a href="support.html">Soporte</a></p>
+    </div>
+  </footer>
+  <script>
+(function () {
+  var KEY = "snaptable-lang";
+  function norm(v) {
+    if (!v) return null;
+    var l = String(v).replace("_", "-").toLowerCase();
+    if (l === "zh-hant" || l === "zh-tw" || l === "zh-hk" || l === "zh-mo") return "zh-Hant";
+    var two = l.split("-")[0];
+    if (two === "en" || two === "ja" || two === "de" || two === "fr" || two === "es") return two;
+    return null;
+  }
+  function stored() { try { return norm(localStorage.getItem(KEY)); } catch (e) { return null; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function fromQuery() {
+    var m = /[?&]lang=([^&#]*)/.exec(location.search);
+    return m ? norm(decodeURIComponent(m[1])) : null;
+  }
+  function apply(lang) {
+    var blocks = document.querySelectorAll("[data-lang]");
+    for (var i = 0; i < blocks.length; i++) {
+      blocks[i].hidden = blocks[i].getAttribute("data-lang") !== lang;
+    }
+    document.documentElement.setAttribute("lang", lang);
+    var main = document.querySelector('main[data-lang="' + lang + '"]');
+    if (main && main.getAttribute("data-title")) document.title = main.getAttribute("data-title");
+    var sels = document.querySelectorAll(".lang-switch select");
+    for (var j = 0; j < sels.length; j++) sels[j].value = lang;
+  }
+  var q = fromQuery();
+  var current = q || stored() || "en";
+  if (q) save(q);
+  function init() {
+    apply(current);
+    var sels = document.querySelectorAll(".lang-switch select");
+    for (var j = 0; j < sels.length; j++) {
+      sels[j].addEventListener("change", function (e) {
+        current = norm(e.target.value) || "en";
+        save(current);
+        apply(current);
+      });
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+  window.addEventListener("storage", function (e) {
+    if (e.key === KEY) { current = norm(e.newValue) || "en"; apply(current); }
+  });
+})();
+  </script>
 </body>
 </html>
