@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>菜谱大全 · 技术支持</title>
+  <style>
+    :root { --bg: #f2ede0; --card: #fcfaf0; --ink: #2b5950; --muted: #666359; --line: #ccc2ad; --accent: #b35229; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 36px 22px 64px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px 24px; }
+    h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: 0.02em; }
+    .meta { margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+    p, li { margin: 0 0 12px; }
+    h2 { margin: 28px 0 10px; font-size: 17px; }
+    ul { padding-left: 1.2em; margin: 0 0 8px; }
+    a { color: var(--accent); }
+    .pending { display: inline-block; margin-top: 4px; padding: 10px 14px; border: 1px dashed var(--accent); border-radius: 8px; background: #f3e4d8; color: var(--accent); font-weight: 600; }
+    footer { margin-top: 22px; color: var(--muted); font-size: 13px; }
+  
+    .lang-bar { position: absolute; top: 16px; right: 16px; z-index: 2; }
+    .lang-bar select {
+      background: #fcfaf0; color: #2b5950; border: 1px solid #ccc2ad;
+      border-radius: 8px; padding: 6px 10px; font-size: 14px;
+    }
+    main, .wrap, header { position: relative; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+
+  </style>
+</head>
+<body>
+
+    <div class="lang-bar">
+      <select id="lang-switch" aria-label="Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select>
+    </div>
+
+<div data-lang="zh-Hans" class="active">
+<main>
+    <article class="card">
+      <h1>技术支持</h1>
+      <p class="meta">菜谱大全 · 版本 2.3 · 更新日期：2026-12-29 · 适用于 iPhone 与 iPad</p>
+      <p>菜谱大全是一款专为家庭日常下厨设计的离线菜谱工具。全部数据保存在本机，无需登录，没有社区、广告或应用内购买。</p>
+      <h2>联系开发者</h2>
+      <p>应用内「意见反馈」仅写在本机，开发者不会收到。如需协助，请发邮件说明你的设备机型、系统版本和遇到的问题：</p>
+      <p><a class="mail" href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+      <p>如需了解数据处理方式，请阅读 <a href="privacy.html">隐私政策</a>。</p>
+      <h2>应用能做什么</h2>
+      <p>内置 60 道一步一图的家常菜，支持按菜名、食材、标签及「一人食、下饭、汤、凉菜、硬菜、快手」筛选，顶部「专题」提供不节食健康瘦、21 天早餐、宝宝辅食、不用揉面面包、一人也好吃和今晚下饭 6 大专题。打开菜谱点「开始做菜」，可先勾选备料清单再进入分步引导与步内计时。支持收藏、写笔记、排一周三餐、生成自动合并同名食材的购物清单，以及在「我的 - 导入菜谱」中粘贴或从文件导入个人菜谱。「厨房」提供计时、用量换算、主食配比、火候油温、冰箱余料、今天吃什么、食材替换、能放多久和 21 天早餐打卡 9 项工具。</p>
+      <h2>常见问题</h2>
+      <ul>
+        <li><strong>要不要注册或联网？</strong>不需要。无账号体系，所有内置菜谱和厨房工具均可完全离线使用。</li>
+        <li><strong>更新版本会丢失之前的收藏和笔记吗？</strong>不会。内置菜谱升级采用按菜名原地更新，会保留你原有的收藏、笔记、做过记录、购物清单和周计划。</li>
+        <li><strong>导入的菜谱和照片存在哪里？</strong>仅保存在本机。相册权限只会在你主动挑选照片时使用。</li>
+        <li><strong>计时结束没有提醒？</strong>计时依靠系统本地通知提醒，请在系统「设置 → 通知 → 菜谱大全」中开启允许通知。</li>
+        <li><strong>怎样清除本机数据？</strong>可在「我的」里一键清除本机数据（导入菜谱与个人记录会删除，内置菜谱保留），卸载应用也会删除全部本地数据。</li>
+      </ul>
+      <h2>安全与过敏提示</h2>
+      <p>动手做菜前请根据个人与家人的过敏史核对食材。热量、时长与难度均为家庭烹饪估算值，宝宝辅食内容仅供家庭参考，不能替代执业医师或营养师的专业建议。</p>
+    </article>
+    <footer>菜谱大全 · 技术支持 · <a href="privacy.html">隐私政策</a></footer>
+  </main>
+</div>
+<div data-lang="zh-Hant">
+<main>
+    <article class="card">
+      <h1>技術支援</h1>
+      <p class="meta">菜譜大全 · 版本 2.3 · 更新日期：2026-12-29 · 適用於 iPhone 與 iPad</p>
+      <p>菜譜大全是一款專為家庭日常下廚設計的離線菜譜工具。全部資料儲存在本機，無需登入，沒有社群、廣告或應用內購買。</p>
+      <h2>聯絡開發者</h2>
+      <p>應用內「意見反饋」僅寫在本機，開發者不會收到。如需協助，請發郵件說明你的裝置機型、系統版本和遇到的問題：</p>
+      <p><a class="mail" href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+      <p>如需瞭解資料處理方式，請閱讀 <a href="privacy.html">隱私政策</a>。</p>
+      <h2>應用能做什麼</h2>
+      <p>內建 60 道一步一圖的家常菜，支援按菜名、食材、標籤及「一人食、下飯、湯、冷盤、硬菜、快手」篩選，頂部「專題」提供不節食健康瘦、21 天早餐、寶寶輔食、不用揉麵麵包、一人也好吃和今晚下飯 6 大專題。開啟菜譜點「開始做菜」，可先勾選備料清單再進入分步引導與步內計時。支援收藏、寫筆記、排一週三餐、生成自動合併同名食材的購物清單，以及在「我的 - 匯入菜譜」中貼上或從檔案匯入個人菜譜。「廚房」提供計時、用量換算、主食配比、火候油溫、冰箱餘料、今天吃什麼、食材替換、能放多久和 21 天早餐打卡 9 項工具。</p>
+      <h2>常見問題</h2>
+      <ul>
+        <li><strong>要不要註冊或聯網？</strong>不需要。無帳號體系，所有內建菜譜和廚房工具均可完全離線使用。</li>
+        <li><strong>更新版本會丟失之前的收藏和筆記嗎？</strong>不會。內建菜譜升級採用按菜名原地更新，會保留你原有的收藏、筆記、做過記錄、購物清單和周計劃。</li>
+        <li><strong>匯入的菜譜和照片存在哪裡？</strong>僅儲存在本機。相簿許可權只會在你主動挑選照片時使用。</li>
+        <li><strong>計時結束沒有提醒？</strong>計時依靠系統本地通知提醒，請在系統「設定 → 通知 → 菜譜大全」中開啟允許通知。</li>
+        <li><strong>怎樣清除本機資料？</strong>可在「我的」裡一鍵清除本機資料（匯入菜譜與個人記錄會刪除，內建菜譜保留），解除安裝應用也會刪除全部本地資料。</li>
+      </ul>
+      <h2>安全與過敏提示</h2>
+      <p>動手做菜前請根據個人與家人的過敏史核對食材。熱量、時長與難度均為家庭烹飪估算值，寶寶輔食內容僅供家庭參考，不能替代執業醫師或營養師的專業建議。</p>
+    </article>
+    <footer>菜譜大全 · 技術支援 · <a href="privacy.html">隱私政策</a></footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  var KEY = "caipu-lang";
+  var select = document.getElementById("lang-switch");
+  function apply(lang) {
+    document.querySelectorAll("[data-lang]").forEach(function (el) {
+      el.classList.toggle("active", el.getAttribute("data-lang") === lang);
+    });
+    if (select) select.value = lang;
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  apply(saved || "zh-Hans");
+  if (select) select.addEventListener("change", function () { apply(select.value); });
+})();
+</script>
+
+</body>
+</html>
