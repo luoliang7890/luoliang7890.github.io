@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古筝调音器 - 技术支持</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Helvetica Neue", sans-serif;
+            line-height: 1.75;
+            color: #e8eaed;
+            background: #12141a;
+            padding: 40px 16px 56px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #1a1d26;
+            border: 1px solid #2c3140;
+            border-radius: 16px;
+            padding: 36px 28px;
+        }
+        h1 { font-size: 24px; margin-bottom: 8px; color: #f4f6fb; font-weight: 700; }
+        h2 { font-size: 17px; margin: 28px 0 10px; color: #f4f6fb; font-weight: 650; }
+        .meta { color: #9aa3b5; font-size: 14px; margin-bottom: 20px; }
+        p, li { font-size: 15px; color: #d5dae4; margin-bottom: 10px; }
+        ul, ol { padding-left: 20px; margin-bottom: 12px; }
+        a { color: #8bb4ff; }
+        a:hover { color: #b9d0ff; }
+        .highlight {
+            background: #222734;
+            border-left: 3px solid #6f8cff;
+            padding: 12px 16px;
+            border-radius: 4px;
+            margin: 16px 0 20px;
+        }
+        .highlight p { margin-bottom: 0; color: #e8eaed; }
+        .footer-nav { margin-top: 32px; padding-top: 16px; border-top: 1px solid #2c3140; font-size: 14px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>技术支持</h1>
+    <p class="meta">古筝调音器　·　版本 2.0（2）　·　更新日期：2026年12月29日</p>
+
+    <div class="highlight">
+        <p>专为 21 弦古筝设计的本机调音与练习辅助工具。不注册、不登录、不上传音频。检测结果仅供参考，并不完全准确。</p>
+    </div>
+
+    <h2>这是什么</h2>
+    <p>古筝调音器面向日常定弦与练琴，不用注册、不连云端。打开即可听弦、看音分、对照 21 弦弦表与弦频表，并支持 21 弦试弹刮奏、传统转调移码对照与听音辨弦训练。音频只在这台设备里计算，不会保存成录音，也不会上传。示数只作参考，不保证完全准确。</p>
+
+    <h2>主要功能</h2>
+    <ul>
+        <li>21 弦弦表与完整弦频表，分高、中、低音区显示音名、简谱与目标频率</li>
+        <li>C、D、E、F、G、A、♭B 七种常见定弦，按传统移码规则切换</li>
+        <li>半圆形音分表，指针落在绿色弧内（约 ±8 音分）即视为准，并同时显示目标频率与测得频率</li>
+        <li>手动选弦、自动识别当前弹奏弦号，支持一键定位 3 号基准弦或下一根未调弦</li>
+        <li>点弦号短播标准参考音；支持对准触感反馈与调音时屏幕常亮</li>
+        <li>每根弦可勾选已调好，手动模式下勾选后自动跳到下一根未调弦</li>
+        <li>21 弦古筝试弹与刮奏：支持点按拨弦、上下滑动刮奏，以及上行刮奏、沧海一声笑、茉莉花、渔舟唱晚跟弹</li>
+        <li>转调移码对照：可视化标出各弦左移、右移或不动，可试听移码前后音高变化并一键切到目标调</li>
+        <li>听音辨弦训练：按当前调式出题，支持全弦或高、中、低音区练习并记录正确率</li>
+        <li>A4 基准（430–450 Hz）、灵敏度和降噪可调；外观支持浅色、深色或跟随系统</li>
+    </ul>
+
+    <h2>怎么用</h2>
+    <ol>
+        <li>允许麦克风。录音只用于当场算音高，不会保存或上传。</li>
+        <li>在主界面选好调式（默认 D 调），也可点「转调移码」对照移码方向后一键切到目标调。</li>
+        <li>手动模式点弦号选弦并听参考音，或点「3号基准弦」「下一根未调」快速定位；自动模式弹奏稳定后锁定弦号。</li>
+        <li>靠近该弦弹一声，看指针：左偏低、右偏高，落到中间绿色即可。</li>
+        <li>对准一会儿会自动勾选已调好，也可点弦号右上角圆圈手动标记并自动跳到下一根未调弦。</li>
+    </ol>
+
+    <h2>定弦说明</h2>
+    <p>弦表按传统 21 弦五声定弦，以 D 调为基础，按传统移码规则切换各调式，只移动特定音级的琴码，与「转调移码对照」中的移码结果完全一致。A4 默认 440 Hz，可在设置里改为 430–450 Hz，用于和钢琴或乐队对齐。改 A4 后全部弦的标准音会一起升降，已调好记录也会清空。</p>
+
+    <h2>常见问题</h2>
+    <ul>
+        <li><strong>听不到音高：</strong>请在系统设置中允许本应用使用麦克风。关闭权限后仍可使用弦表、弦频表、试弹刮奏、转调移码和听音辨弦，点弦号也可听参考音，但无法听弦。</li>
+        <li><strong>指针不准或跳来跳去：</strong>环境尽量安静，手机靠近正在弹的那根弦。嘈杂时在设置里提高降噪；琴声偏弱时提高灵敏度。低音区振动慢、声音弱，可再近一些，或把降噪调轻、灵敏度调高。</li>
+        <li><strong>结果能当专业校音吗：</strong>不能。指针、音分、自动识弦和参考音都可能受环境、弹奏和手机麦克风影响而出现偏差。正式演奏或维修请结合听力和专业校音设备。</li>
+        <li><strong>改了 A4 后勾选没了：</strong>A4 一改，全部调式的已调好记录会清空。这是预期行为。</li>
+        <li><strong>数据存在哪里：</strong>调式、A4、外观、灵敏度、已调好勾选与听音辨弦记录只保存在这台设备。没有账号，也不会同步到云端。在设置中可以恢复默认设置，或清除全部调式记录；清除后无法恢复。卸载应用后，这些本机数据会一并删除。</li>
+    </ul>
+
+    <h2>如何联系我们</h2>
+    <p>支持邮箱：<a href="mailto:luoliang7890@126.com">luoliang7890@126.com</a></p>
+    <p>反馈时请尽量说明设备型号、系统版本、应用版本（当前为 2.0（2））、调式与 A4，以及当时的环境是否嘈杂，便于对照。</p>
+    <p>应用内可在「设置 → 隐私与条款」查看隐私政策与用户协议，在「关于古筝调音器」查看功能说明。</p>
+
+    <p class="footer-nav"><a href="privacy.html">隐私政策</a></p>
+</div>
+</body>
+</html>
